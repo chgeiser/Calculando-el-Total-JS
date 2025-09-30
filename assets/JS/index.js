@@ -6,13 +6,13 @@ precioSpan.innerHTML = precio;
 let cantidadSpan = document.querySelector('.cantidad');
 let totalSpan = document.querySelector('.valor-total');
 
-  function cambiarCantidad(valor) {
-      let cantidad = Number(cantidadSpan.innerHTML) + valor;
+function cambiarCantidad(valor) {
+    let cantidad = Number(cantidadSpan.innerHTML) + valor;
 
-      if (cantidad < 0) cantidad = 0;
+    if (cantidad < 0) cantidad = 0;
 
-      cantidadSpan.innerHTML = cantidad;
-      totalSpan.innerHTML = cantidad * precio;
-    }
+    cantidadSpan.innerHTML = cantidad;
+    totalSpan.innerHTML = cantidad * precio;
+}
 
 
