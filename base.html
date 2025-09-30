@@ -19,18 +19,9 @@
         
               <p>Cantidad:
                 <span class="cantidad">0</span>
-                <button onclick="
-                        numero=document.querySelector('.cantidad')
-                        cuenta=Number(numero.innerHTML)
-                        cuenta= cuenta+1
-                        numero.innerHTML = cuenta"
-                        
+                <button onclick="cambiarCantidad(1);"     
                 >+</button>
-                <button onclick="
-                        numero=document.querySelector('.cantidad')
-                        cuenta=Number(numero.innerHTML)
-                        cuenta= cuenta-1
-                        numero.innerHTML = cuenta"
+                <button onclick="cambiarCantidad(-1);"
                 >-</button>
               </p>
             </div>
